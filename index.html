@@ -78,16 +78,6 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .trial{display:flex;gap:14px 20px;align-items:center;flex-wrap:wrap;border:2px solid var(--pop);border-radius:18px;padding:16px 20px}
 .trial p{margin:0;flex:1 1 320px;color:var(--body)}.trial b{color:var(--ink)}.trial small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .trialstrip{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px;font-size:15px;color:var(--muted)}
-@media(max-width:600px){
-  .top .wrap{gap:8px;flex-wrap:nowrap}.navtopics{display:none}
-  .logo{font-size:16px;gap:8px;white-space:nowrap}.logo>svg{width:30px;height:30px}
-  .modebtn span{display:none}.modebtn{padding:0;width:40px;min-height:40px;flex:none}.modebtn svg{width:18px!important;height:18px!important;flex:none}
-  .logo{min-width:0;flex:1 1 auto;overflow:hidden}.logo span{overflow:hidden;text-overflow:ellipsis}.trialbtn.sm{flex:none}
-  .trialbtn.sm{padding:0 12px;font-size:13px;min-height:40px;white-space:nowrap}
-}
-@media(max-width:430px){.tfree{display:none}}
-@media(max-width:380px){.logo{font-size:15px}.trialbtn.sm{padding:0 10px}}
-@media(max-width:340px){.logo span{display:none}}
 .adminbar{background:var(--warnbg);color:var(--warn);font-size:14px;text-align:center;padding:6px 12px}
 </style>
 <header class="top"><div class="wrap">
@@ -110,7 +100,6 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .heroart .scrw{position:absolute;right:0;bottom:0;width:74%}
 .heroart .stk{position:absolute;left:16px;top:14px;transform:rotate(4deg)}
 .sec{padding-block:clamp(28px,4vw,48px)}
-@media(max-width:600px){.hero .heroart{display:none}.hero .wrap{padding-block:28px 8px}}
 .sech{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.sech h2{font-size:clamp(26px,3vw,32px);letter-spacing:-.02em;margin-right:auto}
 .seg{display:inline-flex;border:2px solid var(--line);border-radius:99px;padding:3px;gap:3px}
 .seg button{border:0;background:none;border-radius:99px;min-height:36px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
@@ -150,15 +139,6 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .ln .nm{font:800 22px "Plus Jakarta Sans",sans-serif;text-align:center;border-radius:12px;line-height:1.5;color:var(--accent);border:2px solid transparent}
 .ln .nm.done{background:var(--mark);color:var(--markInk);border-color:var(--markInk)}.lt{font:800 18px "Plus Jakarta Sans",sans-serif;display:block}
 .ln small{display:block;color:var(--muted);font-size:14px}.ln .go{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:14px}.ln:hover .go{border-color:var(--accent);background:var(--accent);color:var(--bg)}
-.ln .nm{grid-area:nm}.ln>span:nth-child(2){grid-area:txt}.ln .rt{grid-area:rt}.ln .go{grid-area:go}
-.ln{grid-template-areas:"nm txt rt go"}
-@media(max-width:600px){
-  .ln{grid-template-columns:40px minmax(0,1fr) 28px;grid-template-areas:"nm txt go" "nm rt go";column-gap:12px;row-gap:4px}
-  .parts .ln .rt{text-align:left}.ln .nm{font-size:20px;align-self:start;margin-top:2px}
-  .ln small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .src{border-radius:16px;padding:12px 14px}
-  .fan{min-height:240px}
-}
 .ln .rt{text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 .terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .term{border:2px solid var(--line);border-radius:18px;padding:14px 16px}.term b{display:block;font-family:"Plus Jakarta Sans",sans-serif;margin-bottom:4px}.term span{color:var(--muted);font-size:15px}
