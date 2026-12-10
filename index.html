@@ -78,13 +78,23 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .trial{display:flex;gap:14px 20px;align-items:center;flex-wrap:wrap;border:2px solid var(--pop);border-radius:18px;padding:16px 20px}
 .trial p{margin:0;flex:1 1 320px;color:var(--body)}.trial b{color:var(--ink)}.trial small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .trialstrip{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px;font-size:15px;color:var(--muted)}
+@media(max-width:600px){
+  .top .wrap{gap:8px;flex-wrap:nowrap}.navtopics{display:none}
+  .logo{font-size:16px;gap:8px;white-space:nowrap}.logo>svg{width:30px;height:30px}
+  .modebtn span{display:none}.modebtn{padding:0;width:40px;min-height:40px;flex:none}.modebtn svg{width:18px!important;height:18px!important;flex:none}
+  .logo{min-width:0;flex:1 1 auto;overflow:hidden}.logo span{overflow:hidden;text-overflow:ellipsis}.trialbtn.sm{flex:none}
+  .trialbtn.sm{padding:0 12px;font-size:13px;min-height:40px;white-space:nowrap}
+}
+@media(max-width:430px){.tfree{display:none}}
+@media(max-width:380px){.logo{font-size:15px}.trialbtn.sm{padding:0 10px}}
+@media(max-width:340px){.logo span{display:none}}
 .adminbar{background:var(--warnbg);color:var(--warn);font-size:14px;text-align:center;padding:6px 12px}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#home"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#8C4A80"/><path transform="translate(10.64 42.59) scale(0.01421 -0.01421)" fill="#F7CDEB" d="M649 0C1107 0 1393 290 1393 745C1393 1200 1103 1490 649 1490H96V0ZM456 300V1190H627C901 1190 1031 1039 1031 745C1031 452 904 300 631 300Z M1410 0H1801L1892 287H2421L2509 0H2911L2396 1490H1922ZM1982 568 2009 655C2061 821 2109 984 2160 1167C2210 984 2258 821 2307 655L2334 568Z"/></svg><span id="siteName">GHL Made Simple</span></a>
-  <a class="btn sm trialbtn" id="trialTop" href="#" target="_blank" rel="sponsored noopener" hidden>Free 30-day trial ↗</a>
+  <a class="btn sm trialbtn" id="trialTop" href="#" target="_blank" rel="sponsored noopener" hidden><span><span class="tfree">Free </span>30-day trial ↗</span></a>
   <button class="btn sm modebtn" id="modeBtn" type="button"></button>
-  <a class="btn sm" href="#home">Topics</a>
+  <a class="btn sm navtopics" href="#home">Topics</a>
   <button class="btn sm" id="previewBtn" hidden>View as visitor</button>
   <button class="btn sm" id="siteBtn" hidden>Settings</button>
   <button class="btn sm d" id="newBtn" hidden>+ New lesson</button>
@@ -100,6 +110,7 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .heroart .scrw{position:absolute;right:0;bottom:0;width:74%}
 .heroart .stk{position:absolute;left:16px;top:14px;transform:rotate(4deg)}
 .sec{padding-block:clamp(28px,4vw,48px)}
+@media(max-width:600px){.hero .heroart{display:none}.hero .wrap{padding-block:28px 8px}}
 .sech{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.sech h2{font-size:clamp(26px,3vw,32px);letter-spacing:-.02em;margin-right:auto}
 .seg{display:inline-flex;border:2px solid var(--line);border-radius:99px;padding:3px;gap:3px}
 .seg button{border:0;background:none;border-radius:99px;min-height:36px;padding:0 14px;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
@@ -139,6 +150,15 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .ln .nm{font:800 22px "Plus Jakarta Sans",sans-serif;text-align:center;border-radius:12px;line-height:1.5;color:var(--accent);border:2px solid transparent}
 .ln .nm.done{background:var(--mark);color:var(--markInk);border-color:var(--markInk)}.lt{font:800 18px "Plus Jakarta Sans",sans-serif;display:block}
 .ln small{display:block;color:var(--muted);font-size:14px}.ln .go{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:14px}.ln:hover .go{border-color:var(--accent);background:var(--accent);color:var(--bg)}
+.ln .nm{grid-area:nm}.ln>span:nth-child(2){grid-area:txt}.ln .rt{grid-area:rt}.ln .go{grid-area:go}
+.ln{grid-template-areas:"nm txt rt go"}
+@media(max-width:600px){
+  .ln{grid-template-columns:40px minmax(0,1fr) 28px;grid-template-areas:"nm txt go" "nm rt go";column-gap:12px;row-gap:4px}
+  .parts .ln .rt{text-align:left}.ln .nm{font-size:20px;align-self:start;margin-top:2px}
+  .ln small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .src{border-radius:16px;padding:12px 14px}
+  .fan{min-height:240px}
+}
 .ln .rt{text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 .terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .term{border:2px solid var(--line);border-radius:18px;padding:14px 16px}.term b{display:block;font-family:"Plus Jakarta Sans",sans-serif;margin-bottom:4px}.term span{color:var(--muted);font-size:15px}
@@ -179,6 +199,8 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 .ovp a::after{content:"→";color:var(--accent);font-weight:800;flex:none}
 .ovp a:hover,.ovp a:focus-visible{border-color:var(--accent)}.ovp a:hover::after{transform:translateX(3px)}
 .ntools{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.ntools .btn{min-width:40px;padding:0 10px}
+.flinks a,#footAffil a{display:inline-flex;align-items:center;min-height:36px}
+.crumb a{display:inline-flex;align-items:center;min-height:36px}
 .lbox{display:flex;gap:22px;flex-wrap:wrap;padding-block:18px 8px}
 .notes{flex:1 1 340px;display:flex;flex-direction:column;gap:8px}.notes h2{font-size:20px}
 .notes textarea{min-height:120px;border:2px solid var(--line);border-radius:14px;padding:12px;background:var(--surf);font-size:16px;resize:vertical}
@@ -209,7 +231,7 @@ a{color:var(--accent)}button,input,select,textarea{font:inherit;color:inherit}
 <footer style="border-top:2px solid var(--line);color:var(--muted);font-size:14px"><div class="wrap" style="padding-block:28px;display:flex;flex-direction:column;gap:8px;max-width:1160px">
   <b id="footName" style="color:var(--ink);font:800 17px 'Plus Jakarta Sans',sans-serif">GHL Made Simple</b>
   <p style="margin:0;max-width:60ch" id="footAbout">Step-by-step GoHighLevel guides you follow in your own account. Pictures marked Illustration are drawn, not real screenshots.</p>
-  <p id="footLinks" style="margin:4px 0 0;display:flex;gap:6px 18px;flex-wrap:wrap"></p>
+  <p id="footLinks" class="flinks" style="margin:4px 0 0;display:flex;gap:6px 18px;flex-wrap:wrap"></p>
   <p id="footAffil" style="margin:0;font-size:13px;max-width:70ch"></p>
 </div></footer>
 
@@ -436,7 +458,7 @@ function renderLesson(v,si){
   const url=v.videoUrl;
   $('#v').innerHTML=`
   <section class="wrap lhero">
-    <p style="margin:0 0 10px;font-weight:700;color:var(--accent)"><a href="${t?'#t-'+esc(t.id):'#home'}" style="text-decoration:none">${esc(t?.title||'Lessons')}</a> · ${esc(s.part||v.title)}</p>
+    <p class="crumb" style="margin:0 0 6px;font-weight:700;color:var(--accent)"><a href="${t?'#t-'+esc(t.id):'#home'}" style="text-decoration:none">${esc(t?.title||'Lessons')}</a> · ${esc(s.part||v.title)}</p>
     <div class="lrow"><h1><span class="mk">${me?.n||si+1}</span> ${esc(s.title)}</h1>
       ${url&&admin()?`<a class="btn" href="${esc(ytLink(url,s.t))}" target="_blank" rel="noopener">Watch ${ts(s.t)}${end!==undefined?' to '+ts(Math.max(s.t,end-1)):''}</a>`:''}</div>
     ${s.summary?`<p class="lsum">${fmt(s.summary)}</p>`:''}
